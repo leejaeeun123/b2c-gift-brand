@@ -33,6 +33,17 @@ ROWS = [
     ("title-single-item", "Single Item"),
 ]
 CAP = 76.0                        # 이 시트(titles-v2)의 큰 대문자 높이(px). v1 시트는 125
+if os.path.basename(SRC) == "titles-v3-names.png":     # 세트명·단품명 시트 (2026-11-29)
+    ROWS = [
+        ("name-hanttam-geureut-set", "한 땀 그릇 세트"),
+        ("title-stitch-by-stitch", "Stitch by Stitch"),
+        ("name-hanttam-sauce-bowl", "한 땀 소스볼"),
+        ("name-hanttam-round-bowl", "한 땀 라운드볼"),
+        ("name-hanttam-oval-bowl", "한 땀 타원볼"),
+        ("name-mulbangul-jeopsi", "물방울 접시"),
+        ("name-mulkkot-suljan", "물꽃 술잔"),
+    ]
+    CAP = 104.0                   # 한글 줄 높이 148px ÷ v2 시트 한글 줄 108px × 76 → 기존 세트명과 같은 크기
 S = 0.1 * 125.0 / CAP             # 원본 px → viewBox 단위. v1과 같은 출력 크기(큰 대문자 = 12.5단위)가 되게 맞춘다
 PAD = 1.0
 UP = 6       # 트레이싱 전 업스케일 (v2 시트는 글자가 작아 6배)
