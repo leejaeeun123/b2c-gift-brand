@@ -28,7 +28,8 @@ FONTS = [(300, "Pretendard-Light.otf"), (400, "Pretendard-Regular.otf"), (500, "
 
 
 def find_font(ttf):
-    for d in (BOOK, FONTDIR, os.path.expandvars(r"%WINDIR%\Fonts")):
+    for d in (BOOK, FONTDIR, os.path.expandvars(r"%WINDIR%\Fonts"),
+              os.path.expanduser("~/Library/Fonts"), "/Library/Fonts"):
         p = os.path.join(d, ttf)
         if os.path.exists(p):
             return p
